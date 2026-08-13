@@ -11,5 +11,5 @@ On top of the tutorial, I added handling for rate-limit errors (e.g. `TooManyReq
 **Usage:**
 ```bash
 python main.py       # run the agent
-python mini_eval.py       # run sample evaluation questions
+python mini_eval.py  # run sample evaluation questions
 ```
