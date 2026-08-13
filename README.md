@@ -10,6 +10,6 @@ On top of the tutorial, I added handling for rate-limit errors (e.g. `TooManyReq
 
 **Usage:**
 ```bash
-python eda_utils.py       # run the agent
+python main.py       # run the agent
 python mini_eval.py       # run sample evaluation questions
 ```
